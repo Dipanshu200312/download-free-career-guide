@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free Finance Career Guide | Wealth Management & Estate Planning</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --theme-bg: #1A2C63;
+            --theme-text: #F4A21C;
+            --theme-dark: #16244D;
+            --theme-light: #2A3F8C;
+        }
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        body {
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #1A2C63 0%, #2A3F8C 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #F4A21C, #FFC352);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .slide-up {
+            animation: slideUp 0.8s ease-out forwards;
+            opacity: 0;
+        }
+        
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .pulse-glow {
+            animation: pulseGlow 2s infinite;
+        }
+        
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 20px rgba(244, 162, 28, 0.3); }
+            50% { box-shadow: 0 0 40px rgba(244, 162, 28, 0.5); }
+        }
+        
+        .book-cover {
+            perspective: 1000px;
+            transform-style: preserve-3d;
+        }
+        
+        .book-cover-img {
+            transform: rotateY(-10deg);
+            box-shadow: -20px 20px 40px rgba(0, 0, 0, 0.3);
+            transition: transform 0.6s ease;
+        }
+        
+        .book-cover:hover .book-cover-img {
+            transform: rotateY(-5deg) translateY(-10px);
+        }
+        
+        .page-flip {
+            animation: pageFlip 20s ease-in-out infinite;
+        }
+        
+        @keyframes pageFlip {
+            0%, 100% { transform: rotateY(0deg); }
+            50% { transform: rotateY(180deg); }
+        }
+        
+        .btn-glow {
+            box-shadow: 0 5px 15px rgba(244, 162, 28, 0.4);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-glow:hover {
+            box-shadow: 0 8px 25px rgba(244, 162, 28, 0.6);
+            transform: translateY(-3px);
+        }
+        
+        .form-input:focus {
+            box-shadow: 0 0 0 3px rgba(244, 162, 28, 0.2);
+            border-color: #F4A21C;
+        }
+        
+        .stagger-animation > * {
+            opacity: 0;
+        }
+        
+        .stat-counter {
+            font-variant-numeric: tabular-nums;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+    
+    <!-- ================= TOP STRIP ================= -->
+    <div class="bg-gradient-to-r from-[var(--theme-bg)] to-[var(--theme-dark)] text-white text-center py-3 text-sm font-semibold relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent animate-slide-x"></div>
+        <div class="relative z-10">
+            <i class="fas fa-gift mr-2"></i> 
+            <span class="inline-block animate-pulse">🎯 Download Your Free Career Guide for Finance & Wealth Management Careers</span>
+        </div>
+    </div>
+
+    <!-- ================= MAIN HEADER ================= -->
+<header class="w-full flex justify-between items-center py-6 px-6 md:px-12 sticky top-0 z-40 bg-white/90 backdrop-blur-md shadow-sm">
+
+    <!-- LEFT SIDE: LOGO IMAGE -->
+    <div class="flex items-center">
+        <img src="https://www.aafmindia.co.in/cwm-certified-wealth-manager-amp/images/logo.png" 
+             alt="AAFM Logo" 
+             class="h-12 w-auto object-contain">
+    </div>
+
+    <!-- RIGHT SIDE: BUTTON -->
+    <a href="#contact"
+       class="bg-gradient-to-r from-[var(--theme-bg)] to-[var(--theme-light)]
+              hover:from-[var(--theme-light)] hover:to-[var(--theme-bg)]
+              text-white px-6 py-3 rounded-lg transition-all duration-300
+              font-semibold btn-glow flex items-center gap-2 shadow-lg">
+        <i class="fas fa-download"></i>
+        <span>Download Guide</span>
+    </a>
+
+</header>
+
+
+
+
+<!-- ================= HERO SECTION ================= -->
+<section class="py-16 md:py-24 gradient-bg relative overflow-hidden">
+    
+    <!-- Background Elements -->
+    <div class="absolute top-10 left-5 w-40 h-40 bg-[var(--theme-text)]/10 rounded-full blur-2xl float-animation"></div>
+    <div class="absolute bottom-10 right-10 w-52 h-52 bg-[var(--theme-light)]/10 rounded-full blur-2xl float-animation" style="animation-delay: 2s;"></div>
+    
+    <div class="w-[90%] max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center relative z-10">
+        
+        <!-- ================= LEFT SIDE (IMPROVED DESIGN) ================= -->
+        <div class="text-white slide-up space-y-6" style="animation-delay: 0.3s;">
+
+            <!-- Headline Wrapper for Better Layout -->
+            <div class="space-y-4">
+
+                <!-- PRE-TITLE BADGE -->
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-sm rounded-full border border-white/20 shadow-lg animate-fade-in">
+                    <i class="fas fa-graduation-cap text-[ color: #f9b338;]"></i>
+                    <span class="uppercase tracking-wider text-sm font-semibold text-white/90">
+                        Free Career Guide
+                    </span>
+                </div>
+
+                <!-- NEW IMPROVED HEADLINE -->
+                <h2 class="text-4xl md:text-[34px] font-extrabold leading-tight drop-shadow-[0_4px_10px_rgba(0,0,0,0.3)]">
+                    Download Your Free Career Guide & Start Your Journey in
+                    <span class="text-[color:#f9b338;] bg-gradient-to-r from-[var(--theme-light)] to-[#FFB740] bg-clip-text ">
+                        Wealth & Estate Planning, AIF, PMS & Global Finance
+                    </span>
+                </h2>
+
+                <!-- NEW SUBHEADLINE -->
+                <p class="text-xl text-white/90 leading-relaxed max-w-xl">
+                    Discover career opportunities, salary insights, skills required, 
+                    and how top global certifications can shape your future.
+                </p>
+            </div>
+
+            <!-- Decorative line -->
+            <div class="w-24 h-1 bg-gradient-to-r from-[var(--theme-light)] to-[#FFB740] rounded-full"></div>
+        </div>
+
+        <!-- ================= RIGHT SIDE (UNCHANGED) ================= -->
+       <div class="slide-up lg:pl-20 xl:pl-32" style="animation-delay: 0.6s;">
+    <div class="relative lg:ml-8">
+                <!-- Form Card -->
+                <div class="bg-white p-8 rounded-2xl shadow-2xl border border-gray-200 max-w-md mx-auto lg:mx-0 pulse-glow">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold text-[var(--theme-bg)] mb-2">
+                            Download Your Free Career Guide
+                        </h3>
+                        <p class="text-gray-600">
+                            Fill in your details to get immediate access
+                        </p>
+                    </div>
+
+                    <form id="leadForm" class="space-y-4">
+                        <div class="relative">
+                            <i class="fas fa-user absolute left-4 top-4 text-gray-400"></i>
+                            <input type="text" placeholder="Full Name"
+                                   class="w-full p-3 pl-12 border border-gray-300 rounded-lg form-input focus:outline-none transition-colors duration-300"
+                                   required>
+                        </div>
+
+                        <div class="relative">
+                            <i class="fas fa-envelope absolute left-4 top-4 text-gray-400"></i>
+                            <input type="email" placeholder="Email Address"
+                                   class="w-full p-3 pl-12 border border-gray-300 rounded-lg form-input focus:outline-none transition-colors duration-300"
+                                   required>
+                        </div>
+
+                        <div class="relative">
+                            <i class="fas fa-phone absolute left-4 top-4 text-gray-400"></i>
+                            <input type="tel" placeholder="Mobile Number"
+                                   class="w-full p-3 pl-12 border border-gray-300 rounded-lg form-input focus:outline-none transition-colors duration-300"
+                                   required>
+                        </div>
+
+                        <div class="relative">
+                            <i class="fas fa-graduation-cap absolute left-4 top-4 text-gray-400"></i>
+                            <select class="w-full p-3 pl-12 border border-gray-300 rounded-lg form-input focus:outline-none transition-colors duration-300 appearance-none"
+                                    required>
+                                <option value="">Select Your Course</option>
+                                <option>CWM® – Chartered Wealth Manager</option>
+                                <option>CTEP® – Chartered Trust & Estate Planner</option>
+                                <option>CFOM® – Chartered Family Office Manager</option>
+                                <option>AIF Certification</option>
+                                <option>SIF Certification</option>
+                                <option>NISM XA/XB</option>
+                                <option>GIFT City Program</option>
+                                <option>ERA Certification</option>
+                            </select>
+                            <i class="fas fa-chevron-down absolute right-4 top-4 text-gray-400"></i>
+                        </div>
+
+                        <button type="submit"
+                                class="w-full bg-gradient-to-r from-[var(--theme-text)] to-[#FFB740] hover:from-[#FFB740] hover:to-[var(--theme-text)] text-[var(--theme-bg)] p-4 rounded-lg font-bold text-lg transition-all duration-300 btn-glow flex items-center justify-center gap-3">
+                            <i class="fas fa-download"></i>
+                            Download My Free Career Guide
+                        </button>
+
+                        <p class="text-xs text-gray-500 text-center pt-4 border-t border-gray-200">
+                            <i class="fas fa-lock mr-1"></i>
+                            Your information is 100% secure. We respect your privacy.
+                        </p>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- ================= WHAT'S INSIDE SECTION ================= -->
+   <section class="py-20 bg-white">
+    <div class="w-[90%] max-w-7xl mx-auto">
+
+        <!-- Section Title -->
+        <div class="text-center mb-16 slide-up">
+            <h2 class="text-3xl md:text-4xl font-bold text-[var(--theme-bg)] mb-4">
+                Why Choose AAFM® India
+            </h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">
+                Trusted by thousands of finance professionals across India and globally.
+            </p>
+        </div>
+
+        <!-- Feature Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 slide-up stagger-animation" style="animation-delay: 0.3s;">
+
+            <!-- Card 1 -->
+            <div class="bg-gray-50 p-8 rounded-2xl border border-gray-200 hover:border-[var(--theme-text)]/30 hover:shadow-xl transition-all duration-300">
+                <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-[var(--theme-bg)]/10 to-[var(--theme-light)]/10 flex items-center justify-center mb-6">
+                    <i class="fas fa-users text-2xl text-[var(--theme-bg)]"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">25,000+ Professionals Trained</h3>
+                <!-- <p class="text-gray-600">
+                    AAFM® India has empowered thousands of finance professionals with world-class training.
+                </p> -->
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-gray-50 p-8 rounded-2xl border border-gray-200 hover:border-[var(--theme-text)]/30 hover:shadow-xl transition-all duration-300">
+                <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-[var(--theme-bg)]/10 to-[var(--theme-light)]/10 flex items-center justify-center mb-6">
+                    <i class="fas fa-globe text-2xl text-[var(--theme-bg)]"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Global Chartered Certifications</h3>
+                <!-- <p class="text-gray-600">
+                    Earn globally recognized credentials that boost your career across international markets.
+                </p> -->
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-gray-50 p-8 rounded-2xl border border-gray-200 hover:border-[var(--theme-text)]/30 hover:shadow-xl transition-all duration-300">
+                <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-[var(--theme-bg)]/10 to-[var(--theme-light)]/10 flex items-center justify-center mb-6">
+                    <i class="fas fa-chalkboard-teacher text-2xl text-[var(--theme-bg)]"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Industry Experts as Faculty</h3>
+                <!-- <p class="text-gray-600">
+                    Learn directly from top wealth managers, estate planners, and investment professionals.
+                </p> -->
+            </div>
+
+            <!-- Card 4 -->
+            <div class="bg-gray-50 p-8 rounded-2xl border border-gray-200 hover:border-[var(--theme-text)]/30 hover:shadow-xl transition-all duration-300">
+                <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-[var(--theme-bg)]/10 to-[var(--theme-light)]/10 flex items-center justify-center mb-6">
+                    <i class="fas fa-building text-2xl text-[var(--theme-bg)]"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Recognized Across BFSI & FinTech</h3>
+                <!-- <p class="text-gray-600">
+                    Highly valued by banks, NBFCs, AMCs, FinTechs, global advisory firms, and UHNI family offices.
+                </p> -->
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- ================= POPULAR COURSES ================= -->
+  <section class="py-20 bg-gray-50">
+    <div class="w-[90%] max-w-7xl mx-auto">
+
+        <!-- Section Title -->
+        <div class="text-center mb-16 slide-up">
+            <h2 class="text-3xl md:text-4xl font-bold text-[var(--theme-bg)] mb-4">
+                Popular Courses You Can Choose
+            </h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">
+                Explore globally recognized professional certifications to build a high-growth finance career.
+            </p>
+        </div>
+
+        <!-- Courses Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 slide-up stagger-animation" style="animation-delay: 0.3s;">
+
+            <!-- CWM -->
+            <div class="bg-white p-6 rounded-xl border border-gray-200 hover:shadow-xl hover:border-[var(--theme-text)]/30 transition-all duration-300 group cursor-pointer">
+                <h4 class="font-bold text-lg text-gray-800 mb-2">CWM® – Chartered Wealth Manager</h4>
+                <p class="text-gray-600 text-sm">
+                    The global gold standard for wealth management careers.
+                </p>
+            </div>
+
+            <!-- CTEP -->
+            <div class="bg-white p-6 rounded-xl border border-gray-200 hover:shadow-xl hover:border-[var(--theme-text)]/30 transition-all duration-300 group cursor-pointer">
+                <h4 class="font-bold text-lg text-gray-800 mb-2">CTEP® – Chartered Trust & Estate Planner</h4>
+                <p class="text-gray-600 text-sm">
+                    Master wills, trusts, succession & legacy planning.
+                </p>
+            </div>
+
+            <!-- CFOM -->
+            <div class="bg-white p-6 rounded-xl border border-gray-200 hover:shadow-xl hover:border-[var(--theme-text)]/30 transition-all duration-300 group cursor-pointer">
+                <h4 class="font-bold text-lg text-gray-800 mb-2">CFOM® – Chartered Family Office Manager</h4>
+                <p class="text-gray-600 text-sm">
+                    Become a specialist in UHNI family office advisory.
+                </p>
+            </div>
+
+            <!-- AIF -->
+            <div class="bg-white p-6 rounded-xl border border-gray-200 hover:shadow-xl hover:border-[var(--theme-text)]/30 transition-all duration-300 group cursor-pointer">
+                <h4 class="font-bold text-lg text-gray-800 mb-2">AIF Certification – Alternative Investment Funds</h4>
+                <p class="text-gray-600 text-sm">
+                    Learn Cat I, II, III structures, strategies & compliance.
+                </p>
+            </div>
+
+            <!-- SIF -->
+            <div class="bg-white p-6 rounded-xl border border-gray-200 hover:shadow-xl hover:border-[var(--theme-text)]/30 transition-all duration-300 group cursor-pointer">
+                <h4 class="font-bold text-lg text-gray-800 mb-2">SIF Certification – Specialized Investment Funds</h4>
+                <p class="text-gray-600 text-sm">
+                    International fund structuring & investment advisory.
+                </p>
+            </div>
+
+            <!-- NISM -->
+            <div class="bg-white p-6 rounded-xl border border-gray-200 hover:shadow-xl hover:border-[var(--theme-text)]/30 transition-all duration-300 group cursor-pointer">
+                <h4 class="font-bold text-lg text-gray-800 mb-2">NISM XA/XB – Investment Adviser Level 1 & 2</h4>
+                <p class="text-gray-600 text-sm">
+                    SEBI-aligned credential to become a registered investment adviser.
+                </p>
+            </div>
+
+            <!-- GIFT City -->
+            <div class="bg-white p-6 rounded-xl border border-gray-200 hover:shadow-xl hover:border-[var(--theme-text)]/30 transition-all duration-300 group cursor-pointer">
+                <h4 class="font-bold text-lg text-gray-800 mb-2">GIFT City Program</h4>
+                <p class="text-gray-600 text-sm">
+                    Cross-border investments, IFSC compliance, global finance.
+                </p>
+            </div>
+
+            <!-- ERA -->
+            <div class="bg-white p-6 rounded-xl border border-gray-200 hover:shadow-xl hover:border-[var(--theme-text)]/30 transition-all duration-300 group cursor-pointer">
+                <h4 class="font-bold text-lg text-gray-800 mb-2">ERA – Equity Research Analyst</h4>
+                <p class="text-gray-600 text-sm">
+                    Master equity valuation, financial modeling & research.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- ================= TESTIMONIAL SECTION ================= -->
+    <!-- <section class="py-20 bg-white">
+        <div class="w-[90%] max-w-7xl mx-auto">
+            <div class="text-center mb-16 slide-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-[var(--theme-bg)] mb-4">
+                    Success Stories
+                </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Hear from finance professionals who transformed their careers using our guide
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 slide-up stagger-animation" style="animation-delay: 0.3s;">
+                <div class="bg-gradient-to-br from-[var(--theme-bg)] to-[var(--theme-dark)] p-8 rounded-2xl text-white" style="animation-delay: 0.1s;">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 rounded-full border-2 border-[var(--theme-text)] overflow-hidden">
+                            <div class="w-full h-full bg-gradient-to-br from-[var(--theme-text)] to-amber-300 flex items-center justify-center">
+                                <span class="text-xl font-bold">AS</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Amit Sharma</h4>
+                            <p class="text-gray-300">Wealth Manager, Mumbai</p>
+                            <div class="flex items-center gap-1 mt-1">
+                                <i class="fas fa-star text-[var(--theme-text)]"></i>
+                                <i class="fas fa-star text-[var(--theme-text)]"></i>
+                                <i class="fas fa-star text-[var(--theme-text)]"></i>
+                                <i class="fas fa-star text-[var(--theme-text)]"></i>
+                                <i class="fas fa-star text-[var(--theme-text)]"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic mb-6">
+                        "This career guide was the starting point of my journey from banking to wealth management. The certification roadmap helped me choose CWM®, and within 8 months I landed a 40% higher salary role."
+                    </p>
+                    <div class="flex items-center gap-2 text-sm">
+                        <i class="fas fa-certificate text-[var(--theme-text)]"></i>
+                        <span>CWM® Certified | 2022</span>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-200" style="animation-delay: 0.2s;">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 rounded-full border-2 border-[var(--theme-text)] overflow-hidden">
+                            <div class="w-full h-full bg-gradient-to-br from-[var(--theme-text)] to-amber-300 flex items-center justify-center">
+                                <span class="text-xl font-bold">PK</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Priya Khanna</h4>
+                            <p class="text-gray-600">Estate Planning Specialist, Delhi</p>
+                            <div class="flex items-center gap-1 mt-1">
+                                <i class="fas fa-star text-[var(--theme-text)]"></i>
+                                <i class="fas fa-star text-[var(--theme-text)]"></i>
+                                <i class="fas fa-star text-[var(--theme-text)]"></i>
+                                <i class="fas fa-star text-[var(--theme-text)]"></i>
+                                <i class="fas fa-star text-[var(--theme-text)]"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-6">
+                        "The salary insights section was incredibly accurate. It helped me negotiate a better package when switching to estate planning. The step-by-step certification guide saved me months of research."
+                    </p>
+                    <div class="flex items-center gap-2 text-sm">
+                        <i class="fas fa-certificate text-[var(--theme-text)]"></i>
+                        <span>CTEP® Certified | 2023</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- ================= FINAL CTA SECTION ================= -->
+    <section class="py-20 bg-gradient-to-b from-gray-50 to-white" id="contact">
+    <div class="w-[90%] max-w-4xl mx-auto slide-up" style="animation-delay: 0.3s;">
+
+        <div class="bg-white/80 backdrop-blur-xl p-10 rounded-3xl shadow-2xl border border-gray-200 hover:shadow-[0_0_40px_rgba(0,0,0,0.1)] transition-all duration-500">
+
+            <!-- Icon -->
+            <div class="w-20 h-20 rounded-xl bg-gradient-to-br from-[var(--theme-text)]/20 to-[var(--theme-light)]/20 flex items-center justify-center mx-auto mb-6 shadow-lg">
+                <i class="fas fa-file-alt text-3xl text-[var(--theme-bg)]"></i>
+            </div>
+
+            <!-- Heading -->
+            <h2 class="text-3xl font-bold text-[var(--theme-bg)] text-center mb-4">
+                Download Your Free Career Guide
+            </h2>
+
+            <p class="text-gray-600 text-center max-w-xl mx-auto mb-10">
+                Fill in your details to get instant access to your personalized career guide.  
+                Start your journey into Wealth Management, Estate Planning & Global Finance.
+            </p>
+
+            <!-- Form -->
+            <form class="space-y-6 max-w-xl mx-auto">
+
+                <!-- Full Name -->
+                <div class="relative">
+                    <i class="fas fa-user absolute left-4 top-4 text-gray-400"></i>
+                    <input type="text" placeholder="Full Name"
+                           class="w-full p-4 pl-12 rounded-xl border border-gray-300 focus:border-[var(--theme-text)] focus:ring-2 focus:ring-[var(--theme-light)]/40 outline-none transition-all duration-300 bg-white/60 backdrop-blur-md"
+                           required>
+                </div>
+
+                <!-- Email -->
+                <div class="relative">
+                    <i class="fas fa-envelope absolute left-4 top-4 text-gray-400"></i>
+                    <input type="email" placeholder="Email Address"
+                           class="w-full p-4 pl-12 rounded-xl border border-gray-300 focus:border-[var(--theme-text)] focus:ring-2 focus:ring-[var(--theme-light)]/40 outline-none transition-all duration-300 bg-white/60 backdrop-blur-md"
+                           required>
+                </div>
+
+                <!-- Phone -->
+                <div class="relative">
+                    <i class="fas fa-phone absolute left-4 top-4 text-gray-400"></i>
+                    <input type="tel" placeholder="Mobile Number"
+                           class="w-full p-4 pl-12 rounded-xl border border-gray-300 focus:border-[var(--theme-text)] focus:ring-2 focus:ring-[var(--theme-light)]/40 outline-none transition-all duration-300 bg-white/60 backdrop-blur-md"
+                           required>
+                </div>
+
+                <!-- Select Course -->
+                <div class="relative">
+                    <i class="fas fa-graduation-cap absolute left-4 top-4 text-gray-400"></i>
+                    <select
+                        class="w-full p-4 pl-12 rounded-xl border border-gray-300 appearance-none bg-white/60 backdrop-blur-md focus:border-[var(--theme-text)] focus:ring-2 focus:ring-[var(--theme-light)]/40 outline-none transition-all duration-300"
+                        required>
+                        <option value="">Select Your Course</option>
+                        <option>CWM® – Chartered Wealth Manager</option>
+                        <option>CTEP® – Chartered Trust & Estate Planner</option>
+                        <option>CFOM® – Chartered Family Office Manager</option>
+                        <option>AIF Certification – Alternative Investment Funds (Cat I, II & III)</option>
+                        <option>SIF Certification – Specialized Investment Funds</option>
+                        <option>NISM XA & XB – Investment Adviser Level 1 & 2</option>
+                        <option>GIFT City Program – International Financial Services Expertise</option>
+                        <option>ERA Certification – Equity Research Analyst</option>
+                    </select>
+                    <i class="fas fa-chevron-down absolute right-4 top-4 text-gray-400"></i>
+                </div>
+
+                <!-- Button -->
+                <button
+                    class="w-full bg-gradient-to-r from-[var(--theme-bg)] to-[var(--theme-light)] hover:from-[var(--theme-light)] hover:to-[var(--theme-bg)] text-white p-4 rounded-xl font-bold text-lg shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-3">
+                    <i class="fas fa-download"></i>
+                    Download Guide Instantly
+                </button>
+
+                <!-- Privacy -->
+                <p class="text-center text-gray-500 text-sm mt-3">
+                    <i class="fas fa-lock mr-1"></i>
+                    100% secure — we never share your information.
+                </p>
+
+            </form>
+        </div>
+
+    </div>
+</section>
+
+
+   <!-- ================= FOOTER ================= -->
+<footer class="bg-gradient-to-b from-[var(--theme-dark)] to-[var(--theme-bg)] text-white py-14">
+    <div class="w-[90%] max-w-7xl mx-auto">
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+
+            <!-- Logo + About -->
+   <div>
+    <div class="flex items-center gap-3 mb-6">
+
+        <!-- Logo Image -->
+        <img src="https://www.aafmindia.co.in/cwm-certified-wealth-manager-amp/images/logo.png"
+             alt="AAFM Logo"
+             class="w-[13rem] h-auto object-contain">
+
+    </div>
+
+    <p class="text-gray-300 leading-relaxed">
+        Leading provider of global finance certifications in India. Empowering finance professionals with world-class education since 2010.
+    </p>
+</div>
+
+
+            <!-- Quick Links -->
+            <div>
+                <h3 class="text-xl font-bold mb-6">Quick Links</h3>
+                <div class="space-y-4">
+                    <a href="https://aafmindia.org/home/privacy_policy" class="block text-gray-300 hover:text-[var(--theme-text)] transition duration-300">
+                        Privacy Policy
+                    </a>
+                    <a href="#" class="block text-gray-300 hover:text-[var(--theme-text)] transition duration-300">
+                        Terms & Conditions
+                    </a>
+                </div>
+            </div>
+
+          
+
+            <!-- Contact -->
+         <div>
+    <h3 class="text-xl font-bold mb-6">Contact Us</h3>
+    <div class="space-y-4 text-gray-300">
+
+        <!-- Address -->
+        <div class="flex items-center gap-3">
+            <i class="fas fa-map-marker-alt text-[var(--theme-text)]"></i>
+            <a href="google.com/maps?rlz=1C1GCEA_enIN1055IN1055&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KQcOHXs3AQ05MfkT-Z7qkdTI&daddr=3RD+FLOOR+TOWER+1,+Grovers+House,+PLOT+NO.+30,+MAIN+NAJAFGARH+ROAD,+SHIVAJI+MARG,+Paschim+Vihar,+New+Delhi,+Delhi,+110015"
+               target="_blank"
+               class="hover:text-[var(--theme-text)] transition duration-300">
+                Plot No - 30, 3rd Floor, Grover Tower - 1, Main Najafgarh Road,
+                Shivaji Marg, New Delhi - 110015
+            </a>
+        </div>
+
+        <!-- Phone -->
+        <div class="flex items-center gap-3">
+            <i class="fas fa-phone text-[var(--theme-text)]"></i>
+            <a href="tel:+919711797800"
+               class="hover:text-[var(--theme-text)] transition duration-300">
+                +91 9711797800
+            </a>
+        </div>
+
+        <!-- Email -->
+        <div class="flex items-center gap-3">
+            <i class="fas fa-envelope text-[var(--theme-text)]"></i>
+            <a href="mailto:info@aafma.co.in"
+               class="hover:text-[var(--theme-text)] transition duration-300">
+                info@aafma.co.in
+            </a>
+        </div>
+
+    </div>
+</div>
+
+  <!-- Social Media -->
+          <div>
+    <h3 class="text-xl font-bold mb-6">Follow Us</h3>
+
+    <div class="flex items-center gap-4 text-gray-300">
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/aafm.india/" target="_blank"
+           class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center
+                  hover:bg-[var(--theme-text)] transition duration-300">
+            <i class="fab fa-instagram text-xl"></i>
+        </a>
+
+        <!-- Twitter / X -->
+        <a href="https://x.com/AafmIndia" target="_blank"
+           class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center
+                  hover:bg-[var(--theme-text)] transition duration-300">
+            <i class="fab fa-twitter text-xl"></i>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/aafm.in" target="_blank"
+           class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center
+                  hover:bg-[var(--theme-text)] transition duration-300">
+            <i class="fab fa-facebook text-xl"></i>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/company/aafmindia/" target="_blank"
+           class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center
+                  hover:bg-[var(--theme-text)] transition duration-300">
+            <i class="fab fa-linkedin-in text-xl"></i>
+        </a>
+
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@AAFMIndiachannel" target="_blank"
+           class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center
+                  hover:bg-[var(--theme-text)] transition duration-300">
+            <i class="fab fa-youtube text-xl"></i>
+        </a>
+
+    </div>
+</div>
+
+
+        <div class="border-t border-white/20 mt-10 pt-6 text-center text-gray-400 text-sm">
+            <p>© 2023 AAFM® India. All Rights Reserved. AAFM® is a registered trademark.</p>
+        </div>
+
+    </div>
+</footer>
+
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919999999999?text=Hi,%20I'm%20interested%20in%20the%20free%20career%20guide" 
+       target="_blank"
+       class="fixed bottom-6 right-6 w-14 h-14 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center text-white shadow-2xl z-50 hover:scale-110 transition-transform duration-300">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Scroll animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        if (entry.target.classList.contains('slide-up')) {
+                            entry.target.style.animationPlayState = 'running';
+                            entry.target.style.opacity = '1';
+                        }
+                        
+                        // Stagger animation for children
+                        if (entry.target.classList.contains('stagger-animation')) {
+                            const children = entry.target.children;
+                            Array.from(children).forEach((child, index) => {
+                                setTimeout(() => {
+                                    child.style.opacity = '1';
+                                    child.style.animation = 'slideUp 0.6s ease-out forwards';
+                                }, index * 100);
+                            });
+                        }
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe all elements with animation classes
+            document.querySelectorAll('.slide-up, .stagger-animation').forEach(el => {
+                observer.observe(el);
+            });
+            
+            // Form submission handling
+            const forms = document.querySelectorAll('form');
+            forms.forEach(form => {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const submitBtn = form.querySelector('button[type="submit"]');
+                    const originalText = submitBtn.innerHTML;
+                    
+                    // Show loading state
+                    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+                    submitBtn.disabled = true;
+                    
+                    // Simulate API call
+                    setTimeout(() => {
+                        // Show success
+                        submitBtn.innerHTML = '<i class="fas fa-check"></i> Download Started!';
+                        submitBtn.classList.remove('bg-gradient-to-r', 'from-[var(--theme-text)]', 'to-[#FFB740]');
+                        submitBtn.classList.add('bg-green-500', 'hover:bg-green-600');
+                        
+                        // Reset after 3 seconds
+                        setTimeout(() => {
+                            submitBtn.innerHTML = originalText;
+                            submitBtn.disabled = false;
+                            submitBtn.classList.add('bg-gradient-to-r', 'from-[var(--theme-text)]', 'to-[#FFB740]');
+                            submitBtn.classList.remove('bg-green-500', 'hover:bg-green-600');
+                            
+                            // Show download confirmation
+                            alert('Thank you! Your free career guide is now downloading. Please check your email for the PDF link.');
+                        }, 3000);
+                    }, 1500);
+                });
+            });
+            
+            // Course card click handler
+            document.querySelectorAll('.cursor-pointer').forEach(card => {
+                card.addEventListener('click', function() {
+                    // Smooth scroll to form
+                    document.getElementById('leadForm').scrollIntoView({ behavior: 'smooth' });
+                    
+                    // Highlight the form
+                    const formCard = document.querySelector('.pulse-glow');
+                    formCard.classList.add('animate-pulse');
+                    setTimeout(() => {
+                        formCard.classList.remove('animate-pulse');
+                    }, 2000);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
